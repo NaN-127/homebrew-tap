@@ -5,21 +5,21 @@
 class Mobilecraft < Formula
   desc "Local-first MCP toolkit and CLI for Android and iOS automation, diagnostics, and network observability"
   homepage "https://github.com/NaN-127/mobilecraft-dist"
-  version "0.6.0"
+  version "0.7.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/NaN-127/mobilecraft-dist/releases/download/v0.6.0/mobilecraft_0.6.0_darwin_amd64.tar.gz"
-      sha256 "526a9903257966747498d162fb53ee4d8e8ef1830076052d779ae55cd6cb5be7"
+      url "https://github.com/NaN-127/mobilecraft-dist/releases/download/v0.7.0/mobilecraft_0.7.0_darwin_amd64.tar.gz"
+      sha256 "02efc67bc01838e326cf54d022a5cb9fe3a5e90090284802062f72bc98597d3b"
 
       define_method(:install) do
         bin.install "mobilecraft"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/NaN-127/mobilecraft-dist/releases/download/v0.6.0/mobilecraft_0.6.0_darwin_arm64.tar.gz"
-      sha256 "ddaf2e58a55e463ca56b1cd41011f77c99e6d5a443ea235315d5c448aa715d11"
+      url "https://github.com/NaN-127/mobilecraft-dist/releases/download/v0.7.0/mobilecraft_0.7.0_darwin_arm64.tar.gz"
+      sha256 "e7e6a505290c40a17080e09a641c77ebb236b32227e573e9705e48de2b50b8b7"
 
       define_method(:install) do
         bin.install "mobilecraft"
@@ -29,15 +29,15 @@ class Mobilecraft < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NaN-127/mobilecraft-dist/releases/download/v0.6.0/mobilecraft_0.6.0_linux_amd64.tar.gz"
-      sha256 "6e650fd623ff7056a151e7676ff10fe2f5bd8d54bcfa7d3ebc71589caacf3963"
+      url "https://github.com/NaN-127/mobilecraft-dist/releases/download/v0.7.0/mobilecraft_0.7.0_linux_amd64.tar.gz"
+      sha256 "0e12354c34c14287361ab90b681a3261eb626d7ac95694a1814cd9411281d71a"
       define_method(:install) do
         bin.install "mobilecraft"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NaN-127/mobilecraft-dist/releases/download/v0.6.0/mobilecraft_0.6.0_linux_arm64.tar.gz"
-      sha256 "fe0375fd47b8767ea0282374ee501fad64d552d06bd3a03d33f30f21993f6edd"
+      url "https://github.com/NaN-127/mobilecraft-dist/releases/download/v0.7.0/mobilecraft_0.7.0_linux_arm64.tar.gz"
+      sha256 "964cc99911d6ad86b27621cbfda6df13ef6c212edf67a95ecfab1153bd397509"
       define_method(:install) do
         bin.install "mobilecraft"
       end
